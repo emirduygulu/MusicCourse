@@ -9,7 +9,7 @@ export default function Information({ title, image, button, onPress }) {
       <View style={styles.container}>
         <Image source={image} style={styles.image} />
         <Text style={styles.title}>{title}</Text>
-        <TouchableOpacity onPress={() => navigation.navigate('CoursesInfoScreen')}>
+        <TouchableOpacity onPress={onPress}>
         <Text style={styles.button}>{button}</Text>
         </TouchableOpacity>
       </View>
@@ -51,7 +51,7 @@ const styles = StyleSheet.create({
         marginLeft: 10,
         marginRight: 10,
         alignSelf: 'center',
-        width: 220,
+        width: '60vw',
         height: 40,
         backgroundColor: '#332D56',
         borderRadius: 10,

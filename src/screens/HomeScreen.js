@@ -12,10 +12,10 @@ export default function HomeScreen() {
       <Text style={styles.title}>Welcome to the Course Project</Text>
       <View style={styles.buttonContainer}>
       <View style={styles.buttonContent}>
-      <Button title="Popüler Kurslar" onPress={() => navigation.navigate('CourseScreen')} color="#fff" fontWeight="bold" fontSize={16} />
+      <Button title="Popüler Kurslar" onPress={() => navigation.navigate('CourseScreen')} color="#000" fontWeight="bold" fontSize={16} />
       </View>
       <View style={styles.buttonContent}>
-      <Button title="Kurs Bilgileri" onPress={() => navigation.navigate('CoursesInfoScreen')} color="#fff" fontWeight="bold" fontSize={16} /> 
+      <Button title="Kurs Bilgileri" onPress={() => navigation.navigate('CoursesInfoScreen')} color="#000" fontWeight="bold" fontSize={16} /> 
       </View>
       </View>
       
